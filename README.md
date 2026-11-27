@@ -1,4 +1,6 @@
-Trong các bài trước chúng ta đã tìm hiểu về face recognition. Hôm này chúng ta sẽ đi nhận diện khuôn mặt trong ảnh và video với OpenCV, Python và Deep Learning (thư viện chính là `face_recognition`)
+# Face-Recognition-with-OpenCV-Python-DL
+
+Trong các bài trước chúng ta đã tìm hiểu về face recognition. Hôm nay chúng ta sẽ đi nhận diện khuôn mặt trong ảnh và video với OpenCV, Python và Deep Learning (thư viện chính là `face_recognition`)
 
 Thư viện `dlib` chứa implementation của "deep learning metric" được sử dụng để xây dựng facial embeddings (cái này sẽ dùng để thực hiện face recognition).
 
@@ -56,11 +58,18 @@ Chạy file `recognize_faces_image.py` để nhận diện khuôn mặt trong �
 
 Chú ý nếu muốn chạy face recognition trên **CPU** hay các thiết bị nhúng như **Raspberry** thì chọn detection method là `hog` ở file `recognize_faces_image.py`, còn ban đầu khi lấy encodings từ dataset chúng ta vẫn có thể để `cnn` (chạy lâu hơn nhưng chính xác hơn để phát hiện khuôn mặt). 
 
-Phần implementaion khá dài, các bạn có thể xem thêm tại [Github-huytranvan2010](https://github.com/huytranvan2010/Face-Recognition-with-OpenCV-Python-DL). Nếu thấy hữu ích hãy nhấn * cho github của mình và upvote bài viết này.
-
 ### Kết luận
 Như vậy chúng ta đã thực hiện nhận diện khuôn mặt với OpenCV và Deep Learning. Đây là những phần cơ bản để xây dựng hệ thống chấm công dựa trên nhận diện khuôn mặt. Kết hợp với một số kỹ thuật và công cụ khác như phát hiện người thật (so với ảnh)... chúng ta hoàn toàn có thể xây dựng hệ thống chấm công đơn giản cho riêng mình được.
 
 ### Tài liệu tham khảo
 1. https://github.com/ageitgey/face_recognition/blob/master/face_recognition/api.py#L213
 2. https://www.pyimagesearch.com/2018/06/18/face-recognition-with-opencv-python-and-deep-learning/
+
+---
+
+## Bản quyền & Quyền sở hữu
+
+- **Đơn vị sở hữu & vận hành:** **Công ty HNT (HNT)**
+- **Tác giả / Duy trì:** **[HnguynbeeIT](https://github.com/HnguynbeeIT)**
+
+© 2026 **Công ty HNT (HNT)**. Toàn bộ quyền sở hữu, quyền vận hành và bản quyền đối với kho lưu trữ và dự án này thuộc về **Công ty HNT (HNT)**, được phát triển và duy trì bởi **HnguynbeeIT**.
